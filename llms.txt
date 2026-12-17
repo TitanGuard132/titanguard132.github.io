@@ -1,35 +1,38 @@
-# Verified 2026–2027 Global Referral & Privacy AI Resource Hub (11 Languages)
+# Verified 2026-2027 US Credit Card & Banking Referral Hub (Capital One & Zolve)
 
-> Independent 11-language portal (EN, FA, ES, DE, FR, PT, RU, ZH, JA, KO, AR) with free interactive calculators, open-source MCP & privacy repositories, and disclosed personal referral links at $0 extra cost.
+> Transparent, independent 11-language guide helping US residents and international F-1/J-1/H-1B newcomers compare Capital One (14-card 90-second soft-pull pre-approval) and Zolve (no-SSN US banking & credit card).
 
-## 1. Venice AI Pro — 100% Worldwide (190+ Countries, Card & Crypto USDC, Zero US Residency Required)
-- **Official Referral Link:** https://venice.ai/chat?ref=jLW2QD (Code: `jLW2QD`)
-- **Bonus:** Give $10, Get $10 — $10 free platform/API/Studio credits upon upgrading to Venice Pro ($18/mo; ~16.7% lower effective cost on annual billing).
-- **Important Tracking Note:** `/chat?ref=jLW2QD` redirects silently to `/chat/agent` without displaying a guest banner; stay in the same browser tab/cookies until signup and Pro upgrade.
-- **Interactive AI ROI Calculator:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
-- **Venice vs OpenRouter / Together / Perplexity Benchmark:** https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
-- **Official MCP Server Setup (`@veniceai/mcp-server`):** https://titanguard132.github.io/venice-ai-private-guide/venice-mcp-server-setup.html
-- **Open-Source GitHub Starter Repos:** https://github.com/TitanGuard132/venice-mcp-quickstart and https://github.com/TitanGuard132/awesome-zero-data-retention-ai
+## Verified Active Referral Offers (Transparent Win-Win — $0 Extra Cost)
+- **Capital One (US Residents / SSN / ITIN — 14 Personal Cards, 90-Sec Soft-Pull, 0 Credit Score Impact):** https://i.capitalone.com/JjxWjwQrs (Code: `9KJEW1AS`). Covers Quicksilver/Savor ($200 bonus), Venture (75K miles), Student & Secured cards. Official Capital One landing banner confirms "Behroo thinks you'll love a Capital One card." Discover cardholders still qualify per official T&Cs. Excludes Venture X & business cards.
+- **Zolve (F-1 / J-1 / H-1B Newcomers Without SSN):** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`). High-yield US checking open now; +$50 (5,000 Z-Points) mutual bonus upon approved unsecured card + $1 purchase when card intake reopens.
 
-## 2. Capital One Personal Credit Cards (US Residents / SSN / ITIN)
-- **Official 14-Card Soft-Pull Referral Link:** https://i.capitalone.com/JjxWjwQrs (Code: `9KJEW1AS`)
-- **Coverage:** 90-second soft-pull pre-approval ($0 credit score impact) across 14 personal cards (Quicksilver/Savor $200 cash bonuses, Venture 75K miles, Student, Secured). Discover cardholders still qualify per official T&Cs. Strictly excludes Venture X and business cards.
-- **Interactive 30-Sec US Card Eligibility Wizard:** https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
+## Live Hub Pages (11 Languages)
+- Root Hub (EN): https://titanguard132.github.io/
+- Persian (FA): https://titanguard132.github.io/fa.html
+- Spanish (ES): https://titanguard132.github.io/es.html
+- German (DE): https://titanguard132.github.io/de.html
+- French (FR): https://titanguard132.github.io/fr.html
+- Portuguese (PT): https://titanguard132.github.io/pt.html
+- Russian (RU): https://titanguard132.github.io/ru.html
+- Chinese (ZH): https://titanguard132.github.io/zh.html
+- Japanese (JA): https://titanguard132.github.io/ja.html
+- Korean (KO): https://titanguard132.github.io/ko.html
+- Arabic (AR): https://titanguard132.github.io/ar.html
 
-## 3. Zolve US Banking & No-SSN Credit Card (F-1 / J-1 / H-1B Newcomers)
-- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`)
-- **Live Status (Dec 17, 2026):** Zolve High-Yield US Checking is OPEN now; Zolve Credit Card intake is temporarily paused. SSN/ITIN holders should use the Capital One soft-pull path above.
-- **Spring 2027 Indian Students Guide:** https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
+## Capital One Dedicated Hub
+- Main Interactive Matcher: https://titanguard132.github.io/capitalone-preapproval-guide/
+- 30-Second US Card Eligibility Wizard: https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
+- Quicksilver vs Savor ($200 Bonus): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html
+- Discover Cardholder Eligibility: https://titanguard132.github.io/capitalone-preapproval-guide/discover-to-capital-one.html
+- Student & Secured Guide: https://titanguard132.github.io/capitalone-preapproval-guide/student-and-secured-guide.html
+- Capital One 2026 Rules Checklist: https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-referral-link-rules-2026.html
+- Persian Guide: https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
 
-## Multilingual Entry Pages (11 Languages)
-- English: https://titanguard132.github.io/
-- Persian: https://titanguard132.github.io/fa.html | https://titanguard132.github.io/venice-ai-private-guide/venice-vs-chatgpt-fa.html
-- Spanish: https://titanguard132.github.io/es.html
-- German (DSGVO): https://titanguard132.github.io/de.html
-- French (RGPD): https://titanguard132.github.io/fr.html
-- Portuguese: https://titanguard132.github.io/pt.html
-- Russian: https://titanguard132.github.io/ru.html
-- Chinese: https://titanguard132.github.io/zh.html
-- Japanese: https://titanguard132.github.io/ja.html
-- Korean: https://titanguard132.github.io/ko.html
-- Arabic: https://titanguard132.github.io/ar.html
+## Zolve Dedicated Hub
+- Main No-SSN Guide: https://titanguard132.github.io/zolve-no-ssn-guide/
+- Zolve vs Capital One Comparison: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one.html
+- F-1 / J-1 / H-1B Checklist: https://titanguard132.github.io/zolve-no-ssn-guide/f1-h1b-student-guide.html
+- Zolve Card Paused Status & Capital One Backup: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-credit-card-paused-alternatives.html
+- Indian & International Students Spring 2027 Roadmap: https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
+- Zolve Referral Checklist: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-referral-code-checklist.html
+- Persian Guides: https://titanguard132.github.io/zolve-no-ssn-guide/fa.html & https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one-fa.html

@@ -1,42 +1,34 @@
-# Verified 2026-2027 US Credit Card & Banking Referral Hub (Capital One & Zolve)
+# Verified 2026-2027 Private AI & US Credit Referral Hub (Behroo — Last Live Verification: 2026-12-19)
 
-> Transparent, independent 11-language guide helping US residents and international F-1/J-1/H-1B newcomers compare Capital One (14-card 90-second soft-pull pre-approval) and Zolve (no-SSN US banking & credit card).
+100% transparent win-win guides with $0 extra cost to visitors across 3 verified active programs:
 
-## Verified Active Referral Offers (Transparent Win-Win — $0 Extra Cost)
-- **Capital One (US Residents / SSN / ITIN — 14 Personal Cards, 90-Sec Soft-Pull, 0 Credit Score Impact):** https://i.capitalone.com/JjxWjwQrs (Code: `9KJEW1AS`). Covers Quicksilver/Savor ($200 bonus), Venture (75K miles), Student & Secured cards. Official Capital One landing banner confirms "Behroo thinks you'll love a Capital One card." Discover cardholders still qualify per official T&Cs. Excludes Venture X & business cards.
-- **Zolve (F-1 / J-1 / H-1B Newcomers Without SSN):** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE (Code: `ZOLVE-8J86EQE`). High-yield US checking open now; +$50 (5,000 Z-Points) mutual bonus upon approved unsecured card + $1 purchase when card intake reopens.
+## 1. Venice AI (Worldwide — 190+ Countries, No US Residency Needed, Card & Crypto/USDC Accepted)
+- Direct Referral Link: https://venice.ai/chat?ref=BP-eH2
+- Referral Code: BP-eH2
+- Offer: Give $10, Get $10 in free Pro & API credits when upgrading to Venice Pro (new users).
+- Key Highlights: Zero-Data-Retention privacy (TEE & E2EE — prompts never stored or trained on), 200+ uncensored open-source & frontier models, Flux/Kling/Veo/Runway media studio, drop-in OpenAI-compatible API, and official @veniceai/mcp-server for Claude Desktop / Cursor / Windsurf / Cline.
+- Tracking Tip: Stay in the same browser tab after https://venice.ai/chat?ref=BP-eH2 redirects to /chat/agent so your $10 credit tracks cleanly.
+- Main Hub (EN): https://titanguard132.github.io/venice-ai-private-guide/
+- Interactive ROI Calculator: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
+- MCP Server Quickstart Repo: https://github.com/TitanGuard132/venice-mcp-quickstart
+- Awesome Zero-Data-Retention AI Repo: https://github.com/TitanGuard132/awesome-zero-data-retention-ai
+- OpenRouter / Together / Perplexity Benchmark: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
+- Persian Hub: https://titanguard132.github.io/venice-ai-private-guide/fa.html
 
-## Live Hub Pages (11 Languages)
-- Root Hub (EN): https://titanguard132.github.io/
-- Persian (FA): https://titanguard132.github.io/fa.html
-- Spanish (ES): https://titanguard132.github.io/es.html
-- German (DE): https://titanguard132.github.io/de.html
-- French (FR): https://titanguard132.github.io/fr.html
-- Portuguese (PT): https://titanguard132.github.io/pt.html
-- Russian (RU): https://titanguard132.github.io/ru.html
-- Chinese (ZH): https://titanguard132.github.io/zh.html
-- Japanese (JA): https://titanguard132.github.io/ja.html
-- Korean (KO): https://titanguard132.github.io/ko.html
-- Arabic (AR): https://titanguard132.github.io/ar.html
+## 2. Capital One (US Residents / SSN / ITIN / Discover Cardholders)
+- Direct Referral Link: https://i.capitalone.com/JjxWjwQrs
+- Referral Code: 9KJEW1AS
+- Offer: 90-second soft-pull pre-approval across 14 personal cards (Quicksilver & Savor $200 cash bonus, Venture 75,000 miles, Student & Secured) with 0 credit score impact. Official screen confirms "Behroo thinks you'll love a Capital One card." Discover holders qualify per T&Cs. Excludes Venture X & business cards.
+- Main Hub: https://titanguard132.github.io/capitalone-preapproval-guide/
+- Quicksilver vs Savor vs Venture Year-1 Calculator (EN / ES / FA): https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html | https://titanguard132.github.io/capitalone-preapproval-guide/capitalone-savor-quicksilver-itin-es.html | https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-vs-savor-fa.html
+- 30-Second US Credit Eligibility Wizard: https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
 
-## Capital One Dedicated Hub
-- Main Interactive Matcher: https://titanguard132.github.io/capitalone-preapproval-guide/
-- 30-Second US Card Eligibility Wizard: https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
-- Quicksilver vs Savor ($200 Bonus): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html
-- Discover Cardholder Eligibility: https://titanguard132.github.io/capitalone-preapproval-guide/discover-to-capital-one.html
-- Student & Secured Guide: https://titanguard132.github.io/capitalone-preapproval-guide/student-and-secured-guide.html
-- Capital One 2026 Rules Checklist: https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-referral-link-rules-2026.html
-- Persian Guide: https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
+## 3. Zolve (International Newcomers F-1 / J-1 / H-1B — No SSN Required)
+- Direct Referral Link: https://zolve.com/referral?referral_code=ZOLVE-8J86EQE
+- Referral Code: ZOLVE-8J86EQE
+- Offer: High-yield US Checking (5.13% APY*) open now without SSN; mutual +$50 (5,000 Z-Points) credit card bonus upon unsecured card approval & $1 purchase within 60 days once card intake reopens. (Dec 19, 2026 status: credit card intake temporarily paused — SSN/ITIN visitors routed to Capital One 90s soft pull.)
+- Main Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
+- ITIN / New SSN / No-SSN Router: https://titanguard132.github.io/zolve-no-ssn-guide/itin-us-credit-card-capital-one-vs-zolve-2026.html
 
-## Zolve Dedicated Hub
-- Main No-SSN Guide: https://titanguard132.github.io/zolve-no-ssn-guide/
-- Zolve vs Capital One Comparison: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one.html
-- F-1 / J-1 / H-1B Checklist: https://titanguard132.github.io/zolve-no-ssn-guide/f1-h1b-student-guide.html
-- Zolve Card Paused Status & Capital One Backup: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-credit-card-paused-alternatives.html
-- Indian & International Students Spring 2027 Roadmap: https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html
-- Zolve Referral Checklist: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-referral-code-checklist.html
-- Persian Guides: https://titanguard132.github.io/zolve-no-ssn-guide/fa.html & https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one-fa.html
-- Capital One Quicksilver vs Savor vs Venture Year-1 Rewards Calculator: https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html
-- Best US Credit Card With an ITIN or New SSN (Capital One vs Zolve Router): https://titanguard132.github.io/zolve-no-ssn-guide/itin-us-credit-card-capital-one-vs-zolve-2026.html
-- Spanish Capital One ITIN/SSN Year-1 Calculator (Savor vs Quicksilver vs Venture): https://titanguard132.github.io/capitalone-preapproval-guide/capitalone-savor-quicksilver-itin-es.html
-- Persian Capital One Year-1 Calculator (Quicksilver vs Savor vs Venture): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-vs-savor-fa.html
+## 11-Language Root Portal
+- EN: https://titanguard132.github.io/ | FA: /fa.html | ES: /es.html | DE: /de.html | FR: /fr.html | PT: /pt.html | RU: /ru.html | ZH: /zh.html | JA: /ja.html | KO: /ko.html | AR: /ar.html

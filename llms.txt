@@ -1,41 +1,46 @@
-# Verified 2026-2027 Private AI & US Credit Referral Hub (Behroo — Last Live Verification: 2026-12-19)
+# Verified 2026-2027 Two-Track Referral Hub (Behroo — Last Live Verification: 2026-12-21)
 
-100% transparent win-win guides with $0 extra cost to visitors across 3 verified active programs:
+100% transparent win-win guides with $0 extra cost across 4 verified active programs, strictly separated into 2 clean audience tracks:
 
-## 1. Venice AI (Worldwide — 190+ Countries, No US Residency Needed, Card & Crypto/USDC Accepted)
+## TRACK 1 — Developers, Web Scraping, Static ISP Proxies & Private AI (Worldwide — 190+ Countries)
+
+### 1. Webshare Proxies (10 Free Permanent Proxies — Zero Credit Card Required)
+- Direct Referral Link: https://www.webshare.io/?referral_code=dwphcnxprp56
+- Referral Code: dwphcnxprp56
+- Offer: 10 FREE permanent high-speed datacenter proxies + 1 GB/month with zero credit card required, official free Chrome Extension, Datacenter from $2.99/mo (100 proxies), Static Residential US ISP (AT&T/Cox/Sprint) from $6.00/mo (20 IPs), 80M+ Rotating Residential from $3.50 down to $1.40/GB (+ 30% off annual plans).
+- Main Hub & Interactive Savings Calculator: https://titanguard132.github.io/webshare-proxy-guide/
+- 6-Stack AI Agent & Scraper Proxy Generator (Crawl4AI / Puppeteer / Selenium / HTTPX / n8n): https://titanguard132.github.io/webshare-proxy-guide/crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html
+- Open-Source Starter Kit v1.1.0 (Python / Crawl4AI / Playwright / Puppeteer / Selenium / Scrapy / n8n): https://github.com/TitanGuard132/free-proxy-rotator-python-playwright
+- Persian Static ISP Guide: https://titanguard132.github.io/webshare-proxy-guide/fa.html
+
+### 2. Venice AI (Worldwide 190+ Countries — Card & USDC Accepted — Code BP-eH2)
 - Direct Referral Link: https://venice.ai/chat?ref=BP-eH2
 - Referral Code: BP-eH2
-- Offer: Give $10, Get $10 in free Pro & API credits when upgrading to Venice Pro (new users).
-- Key Highlights: Zero-Data-Retention privacy (TEE & E2EE — prompts never stored or trained on), 200+ uncensored open-source & frontier models, Flux/Kling/Veo/Runway media studio, drop-in OpenAI-compatible API, and official @veniceai/mcp-server for Claude Desktop / Cursor / Windsurf / Cline.
-- Tracking Tip: Stay in the same browser tab after https://venice.ai/chat?ref=BP-eH2 redirects to /chat/agent so your $10 credit tracks cleanly.
-- Main Hub (EN): https://titanguard132.github.io/venice-ai-private-guide/
-- Interactive ROI Calculator: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html
+- Offer: Give $10, Get $10 in free Pro & API credits when upgrading to Venice Pro (stay in same browser tab after /chat/agent redirect).
+- Key Highlights: Zero-Data-Retention privacy (TEE & E2EE — prompts never stored or trained on), 200+ uncensored open-source & frontier models, Flux/Kling/Veo media studio, drop-in OpenAI-compatible API, and official @veniceai/mcp-server.
+- Main Hub: https://titanguard132.github.io/venice-ai-private-guide/
+- EU Privacy Guide (English / Deutsch DSGVO / Français RGPD): https://titanguard132.github.io/venice-ai-private-guide/venice-ai-gdpr-dsgvo-teams-eu-2026.html
+- Global 190+ Countries Card & USDC Guide: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-usdc-crypto-global-190-countries-2026.html
 - MCP Server Quickstart Repo: https://github.com/TitanGuard132/venice-mcp-quickstart
 - Awesome Zero-Data-Retention AI Repo: https://github.com/TitanGuard132/awesome-zero-data-retention-ai
-- OpenRouter / Together / Perplexity Benchmark: https://titanguard132.github.io/venice-ai-private-guide/venice-ai-vs-openrouter-together-api-2026.html
-- Persian Hub: https://titanguard132.github.io/venice-ai-private-guide/fa.html
 
-## 2. Capital One (US Residents / SSN / ITIN / Discover Cardholders)
+## TRACK 2 — US Credit Cards & International Newcomer Banking (SSN / ITIN / No-SSN)
+
+### 3. Capital One (US Residents / SSN / ITIN / Discover Cardholders)
 - Direct Referral Link: https://i.capitalone.com/JjxWjwQrs
 - Referral Code: 9KJEW1AS
 - Offer: 90-second soft-pull pre-approval across 14 personal cards (Quicksilver & Savor $200 cash bonus, Venture 75,000 miles, Student & Secured) with 0 credit score impact. Official screen confirms "Behroo thinks you'll love a Capital One card." Discover holders qualify per T&Cs. Excludes Venture X & business cards.
 - Main Hub: https://titanguard132.github.io/capitalone-preapproval-guide/
-- Quicksilver vs Savor vs Venture Year-1 Calculator (EN / ES / FA): https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html | https://titanguard132.github.io/capitalone-preapproval-guide/capitalone-savor-quicksilver-itin-es.html | https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-vs-savor-fa.html
-- 30-Second US Credit Eligibility Wizard: https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html
+- 0 Credit Score Matrix (Quicksilver Secured vs Platinum vs Zolve): https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-secured-vs-platinum-vs-zolve-2026.html
+- F-1 & College Student Calculator: https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-student-cards-f1-ssn-2026.html
+- Quicksilver vs Savor vs Venture Year-1 Calculator (EN / ES / FA): https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html
 
-## 3. Zolve (International Newcomers F-1 / J-1 / H-1B — No SSN Required)
+### 4. Zolve (International Newcomers F-1 / J-1 / H-1B — No SSN Required)
 - Direct Referral Link: https://zolve.com/referral?referral_code=ZOLVE-8J86EQE
 - Referral Code: ZOLVE-8J86EQE
-- Offer: High-yield US Checking (5.13% APY*) open now without SSN; mutual +$50 (5,000 Z-Points) credit card bonus upon unsecured card approval & $1 purchase within 60 days once card intake reopens. (Dec 19, 2026 status: credit card intake temporarily paused — SSN/ITIN visitors routed to Capital One 90s soft pull.)
+- Offer: High-yield US Checking (5.13% APY*) open now without SSN; mutual +$50 (5,000 Z-Points) credit card bonus upon unsecured card approval & $1 purchase within 60 days once card intake reopens.
 - Main Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
 - ITIN / New SSN / No-SSN Router: https://titanguard132.github.io/zolve-no-ssn-guide/itin-us-credit-card-capital-one-vs-zolve-2026.html
 
-## 11-Language Root Portal
+## 11-Language Root Portal (55 Sitemap URLs)
 - EN: https://titanguard132.github.io/ | FA: /fa.html | ES: /es.html | DE: /de.html | FR: /fr.html | PT: /pt.html | RU: /ru.html | ZH: /zh.html | JA: /ja.html | KO: /ko.html | AR: /ar.html
-- Venice AI Global 190+ Countries Card & USDC Crypto Guide (BP-eH2): https://titanguard132.github.io/venice-ai-private-guide/venice-ai-usdc-crypto-global-190-countries-2026.html
-- Capital One Savor Student vs Quicksilver Student (F-1 & College Calculator): https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-student-cards-f1-ssn-2026.html
-
-## 4. Webshare Proxies (Developer & Static ISP Track — 10 Free Proxies, Zero Credit Card)
-- Direct Referral Link: https://www.webshare.io/?referral_code=dwphcnxprp56
-- Interactive Proxy Savings Calculator & Benchmark Hub: https://titanguard132.github.io/webshare-proxy-guide/
-- Open-Source Python / Playwright / Scrapy / n8n Starter Kit: https://github.com/TitanGuard132/free-proxy-rotator-python-playwright

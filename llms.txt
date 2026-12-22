@@ -1,4 +1,4 @@
-# Verified 2026-2027 Two-Track Referral Hub (Behroo — Last Live Verification: 2026-12-21)
+# Verified 2026-2027 Two-Track Referral Hub (Behroo — Last Live Verification: 2026-12-22)
 
 100% transparent win-win guides with $0 extra cost across 4 verified active programs, strictly separated into 2 clean audience tracks:
 
@@ -10,7 +10,8 @@
 - Offer: 10 FREE permanent high-speed datacenter proxies + 1 GB/month with zero credit card required, official free Chrome Extension, Datacenter from $2.99/mo (100 proxies), Static Residential US ISP (AT&T/Cox/Sprint) from $6.00/mo (20 IPs), 80M+ Rotating Residential from $3.50 down to $1.40/GB (+ 30% off annual plans).
 - Main Hub & Interactive Savings Calculator: https://titanguard132.github.io/webshare-proxy-guide/
 - 6-Stack AI Agent & Scraper Proxy Generator (Crawl4AI / Puppeteer / Selenium / HTTPX / n8n): https://titanguard132.github.io/webshare-proxy-guide/crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html
-- Open-Source Starter Kit v1.1.0 (Python / Crawl4AI / Playwright / Puppeteer / Selenium / Scrapy / n8n): https://github.com/TitanGuard132/free-proxy-rotator-python-playwright
+- Open-Source Starter Kit v1.2.0 (Python / LangChain / Crawl4AI / Playwright / Puppeteer / Selenium / Scrapy / n8n): https://github.com/TitanGuard132/free-proxy-rotator-python-playwright
+- Español & Português Static US ISP & Free 10-Proxy Guide: https://titanguard132.github.io/webshare-proxy-guide/webshare-proxies-residenciales-estaticos-es-pt-2026.html
 - Persian Static ISP Guide: https://titanguard132.github.io/webshare-proxy-guide/fa.html
 
 ### 2. Venice AI (Worldwide 190+ Countries — Card & USDC Accepted — Code BP-eH2)
@@ -40,7 +41,8 @@
 - Referral Code: ZOLVE-8J86EQE
 - Offer: High-yield US Checking (5.13% APY*) open now without SSN; mutual +$50 (5,000 Z-Points) credit card bonus upon unsecured card approval & $1 purchase within 60 days once card intake reopens.
 - Main Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
+- Spring 2027 Pre-Arrival US Banking & Credit Checklist (No SSN -> First Card): https://titanguard132.github.io/zolve-no-ssn-guide/spring-2027-us-bank-credit-checklist-no-ssn.html
 - ITIN / New SSN / No-SSN Router: https://titanguard132.github.io/zolve-no-ssn-guide/itin-us-credit-card-capital-one-vs-zolve-2026.html
 
-## 11-Language Root Portal (55 Sitemap URLs)
+## 11-Language Root Portal (57 Sitemap URLs)
 - EN: https://titanguard132.github.io/ | FA: /fa.html | ES: /es.html | DE: /de.html | FR: /fr.html | PT: /pt.html | RU: /ru.html | ZH: /zh.html | JA: /ja.html | KO: /ko.html | AR: /ar.html

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBKR Welcome Shares Calculator (2026–2027): Exact $1-per-$300 Formula &amp; Country Eligibility Checker</title>
+  <meta name="description" content="100% client-side Interactive Brokers (IBKR) Refer-a-Friend Welcome Shares math calculator using the official July 2, 2026 $1-per-$300 net deposit formula (up to $1,000 in IBKR stock), withdrawal impact, and excluded country rules." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://titanguard132.github.io/ibkr-welcome-shares-calculator.html" />
+  <link rel="alternate" hreflang="en" href="https://titanguard132.github.io/ibkr-welcome-shares-calculator.html" />
+  <link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/ibkr-welcome-shares-fa.html" />
+  <link rel="alternate" hreflang="x-default" href="https://titanguard132.github.io/ibkr-welcome-shares-calculator.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How are Interactive Brokers Welcome Shares calculated in 2026–2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Under Interactive Brokers' Refer-A-Friend Program Terms (Form 4841, July 2, 2026), eligible referred clients earn $1 in IBKR Class A stock for every $300 in net deposits of cash or assets during their first year, capped at $1,000 in stock (reached at $300,000 net deposits), subject to a 1-year holding period from the award date."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which countries and account types are excluded from the IBKR Refer-a-Friend program?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Residents of mainland China, Spain, Portugal, Japan, Denmark, Israel, and Poland are excluded. Clients opening accounts at Interactive Brokers Canada Inc. or Interactive Brokers (India) Private Limited are ineligible to receive Welcome Shares. Tax-advantaged accounts (such as IRAs, TFSAs, ISAs), institutional/advisor accounts, and family members or people at the same physical address are excluded."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#08101c; --card:#101c2e; --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --green:#22c55e; --blue:#38bdf8; --amber:#f59e0b; --red:#f87171; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif; background:radial-gradient(circle at top right,#10283f 0%,var(--bg) 55%); color:var(--text); line-height:1.65; }
+    a { color:#7dd3fc; }
+    .wrap { max-width:960px; margin:0 auto; padding:24px 18px 64px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding-bottom:14px; border-bottom:1px solid var(--border); }
+    .pill { display:inline-block; padding:6px 13px; border-radius:999px; background:rgba(56,189,248,0.14); border:1px solid rgba(56,189,248,0.4); color:#bae6fd; font-weight:700; font-size:0.84rem; text-decoration:none; }
+    .disc { margin:16px 0; padding:14px 16px; background:rgba(245,158,11,0.1); border:1px solid rgba(245,158,11,0.4); border-radius:12px; color:#fde68a; font-size:0.9rem; }
+    h1 { font-size:clamp(1.6rem,3.4vw,2.35rem); line-height:1.22; margin:12px 0 10px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; margin:18px 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    label { display:block; font-weight:700; font-size:0.92rem; margin-bottom:6px; color:#e2e8f0; }
+    input, select { width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--border); background:#091322; color:#fff; font-size:1rem; }
+    .kpi-box { background:#07131e; border:2px solid var(--green); border-radius:14px; padding:18px; margin-top:16px; }
+    .kpi { font-size:2rem; font-weight:900; color:#4ade80; }
+    .status-ok { color:#86efac; font-weight:700; }
+    .status-warn { color:#fde68a; font-weight:700; }
+    .status-no { color:#fca5a5; font-weight:700; }
+    .btn { display:inline-block; padding:13px 20px; border-radius:11px; font-weight:800; text-decoration:none; margin:8px 8px 0 0; }
+    .btn-green { background:var(--green); color:#052e16; }
+    .btn-ghost { background:rgba(255,255,255,0.08); border:1px solid var(--border); color:#e2e8f0; }
+    table { width:100%; border-collapse:collapse; margin-top:12px; font-size:0.92rem; }
+    th, td { border:1px solid var(--border); padding:10px; text-align:left; }
+    th { background:#0a1626; color:#bae6fd; }
+    footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--border); color:var(--muted); font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <strong>Behroo Verified Guides — Independent Math Tool</strong>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="pill" href="./index.html">Main Hub</a>
+        <a class="pill" href="./ibkr-welcome-shares-fa.html">نسخه فارسی</a>
+        <a class="pill" href="https://www.interactivebrokers.com/en/trading/referral-member-to-member.php" target="_blank" rel="noopener">Official IBKR Terms</a>
+      </div>
+    </div>
+
+    <div class="disc">
+      <strong>Independent Disclosure &amp; Non-Advice Notice:</strong> This is an independent client-side math calculator — not affiliated with, endorsed by, or acting as an agent/representative of Interactive Brokers. If you open an eligible individual or joint account via the optional personal referral link below and maintain at least $10,000 for 1 year, I may receive a $200 cash referral payment. Nothing on this page is financial, tax, or investment advice, a solicitation to buy/sell securities, or assistance with opening/using a brokerage account. Always review <a href="https://www.interactivebrokers.com/en/trading/referral-member-to-member.php" target="_blank" rel="noopener">Interactive Brokers' official Refer-a-Friend terms</a> directly.
+    </div>
+
+    <h1>IBKR Welcome Shares Math Calculator (2026–2027)</h1>
+    <p style="color:var(--muted);margin-top:0;">Calculate your exact estimated Interactive Brokers Welcome Shares under the current <strong>July 2, 2026 Terms (Form 4841: $1 in IBKR Class A stock per $300 in net deposits, capped at $1,000)</strong> and check jurisdiction &amp; account-type rules — 100% locally in your browser with zero tracking or login.</p>
+
+    <section class="card" aria-label="Interactive Welcome Shares Calculator">
+      <div class="grid">
+        <div>
+          <label for="deposit">Planned Year-1 Deposits / Transfers (USD)</label>
+          <input id="deposit" type="number" min="0" max="1000000" step="1000" value="30000" />
+        </div>
+        <div>
+          <label for="withdraw">Planned Year-1 Withdrawals (USD)</label>
+          <input id="withdraw" type="number" min="0" max="1000000" step="1000" value="0" />
+        </div>
+        <div>
+          <label for="country">Country of Residence</label>
+          <select id="country">
+            <option value="eligible">United States / UK / EU (DE, FR, NL, CH, IT, IE, SE...) / SG / HK / UAE / Other Eligible</option>
+            <option value="no_shares">Canada or India (Ineligible for Welcome Shares)</option>
+            <option value="excluded">Mainland China, Spain, Portugal, Japan, Denmark, Israel, or Poland (Excluded)</option>
+          </select>
+        </div>
+        <div>
+          <label for="acct">Account Type</label>
+          <select id="acct">
+            <option value="individual">Individual or Joint Taxable Brokerage Account</option>
+            <option value="tax_adv">Tax-Advantaged Account (IRA, Roth IRA, TFSA, ISA, etc.)</option>
+            <option value="inst">Advisor / Hedge Fund / Institutional / Same Household</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="kpi-box" id="outBox">
+        <div style="font-size:0.9rem;color:#94a3b8;">Estimated IBKR Welcome Shares Value (Awarded at $1 per $300 Net Deposit, Cap $1,000):</div>
+        <div class="kpi" id="kpiVal">$100.00</div>
+        <div id="statusMsg" class="status-ok" style="margin-top:8px;"></div>
+        <div id="detailMsg" style="margin-top:8px;font-size:0.92rem;color:#cbd5e1;"></div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <a class="btn btn-green" href="https://ibkr.com/referral/behroo690" target="_blank" rel="noopener noreferrer sponsored">Open Official IBKR Referral Link (Up to $1,000 Stock) →</a>
+        <a class="btn btn-ghost" href="https://www.interactivebrokers.com/en/trading/referral-member-to-member.php" target="_blank" rel="noopener">Verify Official IBKR Program Page</a>
+      </div>
+      <p style="font-size:0.85rem;color:#fde68a;margin-top:12px;"><strong>Tracking Reminder:</strong> Per IBKR terms, new clients must apply directly through a unique referral link in a normal browser session (avoid ad-blockers stripping attribution); retroactive referral claims after applying are not accepted.</p>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;font-size:1.25rem;">Verified Program Reference Table (Form 4841 — July 2, 2026)</h2>
+      <table>
+        <thead>
+          <tr><th>Net Year-1 Deposit (Cash / ACATS Assets)</th><th>Direct Signup Bonus</th><th>Via Disclosed Referral Link ($1 / $300)</th><th>1-Year Vesting / Hold Rule</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$10,000</td><td>$0</td><td>$33.33 in IBKR stock</td><td>1 year from award date</td></tr>
+          <tr><td>$30,000</td><td>$0</td><td>$100.00 in IBKR stock</td><td>1 year from award date</td></tr>
+          <tr><td>$100,000</td><td>$0</td><td>$333.33 in IBKR stock</td><td>1 year from award date</td></tr>
+          <tr><td>$300,000+</td><td>$0</td><td>$1,000.00 (Program Cap)</td><td>1 year from award date</td></tr>
+        </tbody>
+      </table>
+      <ul style="color:#cbd5e1;font-size:0.92rem;margin-top:14px;">
+        <li><strong>Why many older guides are outdated:</strong> Earlier IBKR terms awarded $1 per $100; under the verified July 2, 2026 Terms (Form 4841), the rate is <strong>$1 in IBKR Class A stock per $300 in net deposits</strong> (withdrawals in Year 1 reduce awarded shares proportionally).</li>
+        <li><strong>Lockup &amp; Taxes:</strong> Awarded shares cannot be sold or transferred for 1 year from the award date (dividends and voting rights apply during the hold). For US tax residents, IBKR reports vested share value as ordinary income on <strong>IRS Form 1099-MISC</strong>.</li>
+        <li><strong>Strict Non-Involvement Rule:</strong> Referrers cannot assist with opening your account, train you on the platform, or act as a point of contact with IBKR; direct all account questions solely to Interactive Brokers.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Independent educational tool by Behroo Verified Guides — zero affiliation with Interactive Brokers Group, Inc. Neither the Welcome Shares program nor this page constitutes a solicitation or recommendation to buy, sell, or hold any security.
+    </footer>
+  </div>
+
+  <script>
+    function calcIBKR() {
+      const dep = Math.max(0, Number(document.getElementById('deposit').value) || 0);
+      const wd = Math.max(0, Number(document.getElementById('withdraw').value) || 0);
+      const country = document.getElementById('country').value;
+      const acct = document.getElementById('acct').value;
+      const net = Math.max(0, dep - wd);
+      const rawBonus = Math.min(1000, net / 300);
+      const kpi = document.getElementById('kpiVal');
+      const status = document.getElementById('statusMsg');
+      const detail = document.getElementById('detailMsg');
+
+      if (country === 'excluded') {
+        kpi.textContent = '$0.00';
+        status.className = 'status-no';
+        status.textContent = 'Not Eligible: Residents of mainland China, Spain, Portugal, Japan, Denmark, Israel, and Poland are excluded from the IBKR Refer-a-Friend program.';
+        detail.textContent = 'Check official Interactive Brokers terms directly for your jurisdiction.';
+        return;
+      }
+      if (acct !== 'individual') {
+        kpi.textContent = '$0.00';
+        status.className = 'status-no';
+        status.textContent = 'Not Eligible: Only new Individual or Joint taxable brokerage accounts (not same household/family) qualify.';
+        detail.textContent = 'Tax-advantaged accounts (IRAs, TFSAs, ISAs), advisor accounts, and institutional accounts are excluded.';
+        return;
+      }
+      if (country === 'no_shares') {
+        kpi.textContent = '$0.00 (Shares Excluded)';
+        status.className = 'status-warn';
+        status.textContent = 'Notice for Canada & India: Referred accounts at IBKR Canada or IBKR India are ineligible to receive Welcome Shares.';
+        detail.textContent = 'Verify eligibility directly on Interactive Brokers before applying.';
+        return;
+      }
+      kpi.textContent = '$' + rawBonus.toFixed(2);
+      if (net >= 10000) {
+        status.className = 'status-ok';
+        status.textContent = 'Eligible Pattern: Net Year-1 deposit of $' + net.toLocaleString() + ' qualifies for ~$' + rawBonus.toFixed(2) + ' in IBKR Welcome Shares (1-year vest).';
+      } else if (net > 0) {
+        status.className = 'status-warn';
+        status.textContent = 'Partial Welcome Shares: ~$' + rawBonus.toFixed(2) + ' in IBKR stock at $1/$300 (note: referrer $200 payout requires client to deposit & maintain $10,000+ for 1 year).';
+      } else {
+        status.className = 'status-warn';
+        status.textContent = 'Enter a positive net Year-1 deposit amount to calculate estimated IBKR Welcome Shares.';
+      }
+      detail.textContent = 'Formula (Form 4841): min($1,000, max(0, Deposits - Withdrawals) / 300). Direct signup without a referral link awards $0 in Welcome Shares. Shares are locked from sale/transfer for 1 year.';
+    }
+    ['deposit','withdraw','country','acct'].forEach(id => document.getElementById(id).addEventListener('input', calcIBKR));
+    ['country','acct'].forEach(id => document.getElementById(id).addEventListener('change', calcIBKR));
+    calcIBKR();
+  </script>
+</body>
+</html>
